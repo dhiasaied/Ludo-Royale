@@ -6,30 +6,6 @@
 ![Dart](https://img.shields.io/badge/Dart-3.6.1-0175C2?logo=dart&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-16133A)
 
-## Table of Contents
-
-- [Project Name](#project-name)
-- [Overview](#overview)
-- [Project Objectives](#project-objectives)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [UI/UX Design](#uiux-design)
-- [Project Architecture](#project-architecture)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
-- [Configuration](#configuration)
-- [Screenshots & Preview](#screenshots--preview)
-- [Video Presentation](#video-presentation)
-- [Performance & Optimization](#performance--optimization)
-- [Responsive Design](#responsive-design)
-- [Security](#security)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
-- [License](#license)
-
-## Project Name
-
 **Ludo Royale** (package `ludo_royale`, version `1.0.0+1`)
 
 ## Overview
@@ -104,6 +80,10 @@ The game needs no server, account or connection to play. Horses, board and die a
 | flutter_test, [flutter_lints](https://pub.dev/packages/flutter_lints) | SDK, ^5.0.0 | Automated tests and static analysis |
 
 Flutter and Dart versions are those used for development. `pubspec.yaml` requires Dart `^3.6.1`.
+
+### Credits and Third-Party Notices
+
+The bundled Fredoka font is distributed under the [SIL Open Font License 1.1](assets/fonts/OFL.txt).
 
 ## UI/UX Design
 
@@ -261,7 +241,7 @@ flutter run -d chrome
 
 ## Video Presentation
 
-No video presentation is available yet.
+No video presentation is currently available for this project.
 
 ## Performance & Optimization
 
@@ -300,10 +280,12 @@ Saved data is not encrypted, as it contains only game state and preferences.
 
 ## Author
 
-**Dhia Saied**
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
+
+- GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-No licence has been specified for this project yet, so default copyright rules apply.
-
-The bundled Fredoka font is distributed under the [SIL Open Font License 1.1](assets/fonts/OFL.txt).
+© Dhia Eddine Saied — All Rights Reserved.
